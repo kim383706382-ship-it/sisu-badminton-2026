@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 220 170" width="220" height="170" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="t-frame" x2=".94" y2="1">
+      <stop stop-color="#86edff"/><stop offset=".34" stop-color="#32acff"/><stop offset=".85" stop-color="#0755c7"/>
+    </linearGradient>
+    <linearGradient id="t-blue" x2=".25" y2="1">
+      <stop stop-color="#43bfff"/><stop offset=".58" stop-color="#1470dc"/><stop offset="1" stop-color="#0b408c"/>
+    </linearGradient>
+    <linearGradient id="t-cup">
+      <stop stop-color="#ffae13"/><stop offset=".12" stop-color="#ffe455"/><stop offset=".25" stop-color="#fff9ac"/><stop offset=".42" stop-color="#ffe353"/><stop offset=".68" stop-color="#ffca0e"/><stop offset=".88" stop-color="#ffad12"/><stop offset="1" stop-color="#ffe764"/>
+    </linearGradient>
+    <linearGradient id="t-crown" x2="0" y2="1">
+      <stop stop-color="#fff9b4"/><stop offset=".36" stop-color="#ffe438"/><stop offset="1" stop-color="#ffad0a"/>
+    </linearGradient>
+    <linearGradient id="t-bed" x2=".45" y2="1">
+      <stop stop-color="#fff"/><stop offset=".6" stop-color="#e6f8ff"/><stop offset="1" stop-color="#a5ddff"/>
+    </linearGradient>
+    <pattern id="t-net" patternUnits="userSpaceOnUse" width="5.6" height="5.6">
+      <path d="M0 0H5.6M0 0V5.6" stroke="#3b8cdb" stroke-width="1.65"/>
+    </pattern>
+    <g id="t-racket">
+      <path d="M0-72V-6" stroke="#fff" stroke-width="14"/>
+      <ellipse cy="-98" rx="23" ry="31" fill="#fff" stroke="#fff" stroke-width="15"/>
+      <path d="M0-68V-5" stroke="#0b408c" stroke-width="5.7"/>
+      <path d="M-1-65V-39" stroke="#5fd2ff" stroke-width="1.8"/>
+      <path d="M-3-70L-2-62H2L3-70" fill="#ffe133" stroke="#0b408c" stroke-width="2"/>
+      <ellipse cy="-98" rx="23" ry="31" fill="url(#t-bed)" stroke="#0b408c" stroke-width="8"/>
+      <ellipse cy="-98" rx="20.4" ry="28.3" fill="url(#t-net)"/>
+      <ellipse cy="-98" rx="23" ry="31" stroke="url(#t-frame)" stroke-width="3.9"/>
+      <path d="M-20.1-113C-16-123-9-128 0-128" stroke="#fff" stroke-width="1.8"/>
+      <path d="M-23-97L-22-89M23-97L22-89" stroke="#ffe637" stroke-width="3.8"/>
+      <path d="M-3.8-39H3.8L4.6-3Q0 0-4.6-3Z" fill="#fff" stroke="#0b408c" stroke-width="2.5"/>
+      <path d="M-3-33L3-36M-3-27L3-30M-3-21L3-24M-3-15L3-18M-3-9L3-12" stroke="#75baff" stroke-width="1.4"/>
+    </g>
+    <g id="t-glint">
+      <path d="M0-11Q2-2 10 0Q2 2 0 11Q-2 2-10 0Q-2-2 0-11Z" fill="#ffdc25" stroke="#fff" stroke-width="7"/>
+      <path d="M0-11Q2-2 10 0Q2 2 0 11Q-2 2-10 0Q-2-2 0-11Z" fill="#ffdc25" stroke="#0b408c" stroke-width="1.8"/>
+    </g>
+    <path id="t-silhouette" fill-rule="evenodd" d="M66 50Q66 44 72 44H148Q154 44 154 50V55H161Q172 55 171 68Q168 96 137 99Q130 108 118 112V122Q119 127 129 128V133H137Q142 133 142 139L145 149Q145 154 140 154H80Q75 154 75 149L78 139Q78 133 83 133H91V128Q101 127 102 122V112Q90 108 83 99Q52 96 49 68Q48 55 59 55H66ZM70 68H61Q63 78 73 83ZM150 68L147 83Q157 78 159 68Z"/>
+    <g id="t-handle">
+      <path d="M76 61H60Q51 61 56 74Q62 92 86 94" stroke="#0b408c" stroke-width="14"/>
+      <path d="M76 61H60Q51 61 56 74Q62 92 86 94" stroke="url(#t-crown)" stroke-width="9"/>
+      <path d="M66 59H60Q54 59 54 65" stroke="#fff9c7" stroke-width="2.8"/>
+    </g>
+  </defs>
+  <ellipse cx="110" cy="154" rx="69" ry="7" fill="#2468ac" opacity=".12"/>
+  <use xlink:href="#t-racket" transform="translate(110 139) rotate(-34)"/>
+  <use xlink:href="#t-racket" transform="translate(110 139) rotate(34)"/>
+  <use xlink:href="#t-silhouette" stroke="#8bbce5" stroke-width="10" opacity=".38" transform="translate(0 2)"/>
+  <use xlink:href="#t-silhouette" stroke="#fff" stroke-width="10" fill="#fff"/>
+  <use xlink:href="#t-handle"/>
+  <use xlink:href="#t-handle" transform="translate(220 0) scale(-1 1)"/>
+  <g stroke="#0b408c" stroke-width="3.1">
+    <path d="M101 108V119Q101 126 94 127L91 134H129L126 127Q119 126 119 119V108Z" fill="url(#t-cup)"/>
+    <path d="M96 115Q110 118 124 115Q127 110 124 108H96Q93 110 96 115Z" fill="url(#t-crown)" stroke-width="2.5"/>
+    <path d="M69 50Q69 110 110 112Q151 110 151 50Z" fill="url(#t-cup)"/>
+    <path d="M76 61Q80 107 117 107Q141 103 149 69Q141 110 110 110Q77 108 76 61Z" fill="#e7830d" opacity=".52" stroke="none"/>
+    <path d="M77 62Q78 74 82 81" stroke="#fffecc" stroke-width="4.5"/>
+    <path d="M85 86L87 89" stroke="#fff" stroke-width="3.5"/>
+    <path d="M142 64L141 70" stroke="#fff4a8" stroke-width="2.8"/>
+    <path d="M69 52H151V60Q110 65 70 60Z" fill="#c2800a" opacity=".3" stroke="none"/>
+    <rect x="65" y="43" width="90" height="13" rx="6.5" fill="url(#t-crown)"/>
+    <path d="M72 47H98M105 47H110" stroke="#fff" stroke-width="2.4"/>
+    <path d="M110 63L115.8 74.1L128 75.8L119.1 84.4L121.4 96.7L110 91L98.6 96.7L100.9 84.4L92 75.8L104.2 74.1Z" fill="#fff9d7" stroke="#d88400" stroke-width="2.3"/>
+    <path d="M110 67L114 76L124 77" stroke="#fff" stroke-width="2.9"/>
+    <rect x="87" y="128" width="46" height="9" rx="4.5" fill="url(#t-cup)" stroke-width="2.6"/>
+    <path d="M84 134H136Q141 134 142 139L145 149Q145 154 140 154H80Q75 154 75 149L78 139Q79 134 84 134Z" fill="url(#t-blue)"/>
+    <path d="M84 138H90" stroke="#a3e8ff" stroke-width="2.4"/>
+    <rect x="96" y="139" width="28" height="10" rx="3" fill="url(#t-cup)" stroke-width="2"/>
+  </g>
+  <use xlink:href="#t-glint" transform="translate(110 20) scale(.95)"/>
+  <use xlink:href="#t-glint" transform="translate(27 102) scale(.89)"/>
+  <use xlink:href="#t-glint" transform="translate(193 100) scale(.82)"/>
+  <path d="M48 116L40 124M55 124L52 133M171 122L177 131M179 114L187 119" stroke="#fff" stroke-width="10"/>
+  <path d="M48 116L40 124M171 122L177 131" stroke="#368fea" stroke-width="5.5"/>
+  <path d="M55 124L52 133M179 114L187 119" stroke="#ffc728" stroke-width="5.5"/>
+</svg>
