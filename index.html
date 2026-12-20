@@ -808,7 +808,31 @@ body{
 .sk-court:after{content:"";position:absolute;inset:-6px;border:3px solid #ffdf28;box-shadow:0 0 0 1px #0654aa,0 0 12px #fff3a052;border-radius:9px;opacity:0;transition:opacity .18s;pointer-events:none}
 .sk-court[aria-pressed=true]:after{opacity:1}
 .sk-court[aria-pressed=true] b{background:#ffdb28;color:#063274;box-shadow:0 3px 0 #064aa980}
-@media(hover:hover){.sk-court:hover{filter:brightness(1.1)}}
+@media(hover:hover){.sk-court:hover .sk-lines{background-color:#fff2}}
+/* The legend and the ticket stay still while the six courts move together. */
+@media (prefers-reduced-motion:no-preference){
+ .sk-venue{perspective:1060px;perspective-origin:50% 46%;--court-base:14deg;--court-lift:17px}
+ .sk-courts{
+  /* Only the six buttons should receive taps, even edge-on during a turn. */
+  pointer-events:none;transform-style:preserve-3d;
+  transform:translate(var(--court-x,0%),var(--court-y,0%))
+    rotateX(calc(var(--court-base) + var(--court-pitch,0deg))) rotateY(var(--court-yaw,0deg));
+  transition:transform .45s cubic-bezier(.2,.72,.29,1)
+ }
+ .sk-court{
+  pointer-events:auto;isolation:auto;transform-style:preserve-3d;transform:translateZ(1px);
+  transition:transform .32s cubic-bezier(.2,.72,.29,1),box-shadow .24s
+ }
+ .sk-court[aria-pressed=true]{
+  transform:translateZ(var(--court-lift)) translateY(-1px);
+  box-shadow:0 5px 0 #0642918f,0 12px 15px #0027725c
+ }
+ .sk-court b{translate:0 0 10px;pointer-events:none}
+ .sk-court:active{transform:translateZ(4px)}
+}
+@media(max-width:735px) and (prefers-reduced-motion:no-preference){
+ .sk-venue{perspective:780px;--court-base:12deg;--court-lift:9px}
+}
 .sk-legend{display:flex;justify-content:center;gap:25px;font-size:clamp(14px,1.75cqw,17px);font-weight:700}
 .sk-legend>span{display:flex;gap:8px;align-items:center}
 .sk-legend>span:before{content:"";width:.82em;height:.82em;border-radius:4px;border:1.6px solid #fff;background:#068367}
@@ -1331,7 +1355,7 @@ body{
 }
 
 </style>
-<script type="module" src="./app.js?v=02845208bc47"></script>
+<script type="module" src="./app.js?v=db65ece1674c"></script>
 </head>
 <body>
 <a class="skip" href="#guide">直接查看比赛流程</a>
